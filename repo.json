@@ -1,0 +1,50 @@
+{
+  "repo": "Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo Yangtian Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Yangtian Desktop Intel (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "yangtian"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/扬天Yangtian/YangTian M4900C",
+      "slug": "lenovo-yangtian-m4900c-efi",
+      "title_en": "Lenovo Yangtian M4900C",
+      "folder": "Lenovo-Yangtian-M4900C",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/扬天Yangtian/YangTian M4900T",
+      "slug": "lenovo-yangtian-m4900t-efi",
+      "title_en": "Lenovo YangTian M4900T",
+      "folder": "Lenovo-YangTian-M4900T",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/扬天Yangtian/YangTian T4900-V",
+      "slug": "lenovo-yangtian-t4900-v-efi",
+      "title_en": "Lenovo Yangtian T4900-V",
+      "folder": "Lenovo-Yangtian-T4900-V",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/扬天Yangtian/YangTian T4900d",
+      "slug": "lenovo-yangtian-t4900d-efi",
+      "title_en": "Lenovo Yangtian T4900d",
+      "folder": "Lenovo-Yangtian-T4900d",
+      "version": "1.0.8"
+    }
+  ]
+}
