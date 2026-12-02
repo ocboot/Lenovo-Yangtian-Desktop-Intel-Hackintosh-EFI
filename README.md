@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Lenovo Yangtian M4900C** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-M4900C-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-m4900c-efi/)
-- **Lenovo YangTian M4900T** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YangTian-M4900T-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-m4900t-efi/)
-- **Lenovo Yangtian T4900-V** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-T4900-V-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-t4900-v-efi/)
-- **Lenovo Yangtian T4900d** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-T4900d-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-t4900d-efi/)
+- **Lenovo Yangtian M4900C** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-M4900C-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-m4900c-hackintosh-efi/)
+- **Lenovo YangTian M4900T** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YangTian-M4900T-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-m4900t-hackintosh-efi/)
+- **Lenovo Yangtian T4900-V** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-T4900-V-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-t4900-v-hackintosh-efi/)
+- **Lenovo Yangtian T4900d** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-T4900d-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-t4900d-hackintosh-efi/)
 
 ## Installation Guide
 
